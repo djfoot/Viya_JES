@@ -1,0 +1,14 @@
+
+        Source ID     Source Name
+-----------------  --------------
+alice@example.com  Alice_Anderson
+
+      Target ID  Target Name
+---------------  -----------
+bob@example.com  Bob_Brown
+
+Group ID Copied
+---------------
+OTRCIS_READER
+OTRCIS_WRITER
+
