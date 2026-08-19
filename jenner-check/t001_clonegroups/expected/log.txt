@@ -1,0 +1,120 @@
+NOTE: Option OBS changed to 100.
+NOTE: Fileref _WEBOUT assigned to ./webout.html.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref _webout (/tmp/work/r_12efb038ee5c4cf1b2ac6775a3de909f/webout.html)
+NOTE: DATA _null_ completed. Output written to fileref _webout (/tmp/work/r_12efb038ee5c4cf1b2ac6775a3de909f/webout.html)
+NOTE: DATA work.users_j_items
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote work.users_j_items (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA viya_users_curr
+
+
+NOTE: Read 1 rows from work.users_j_items.
+NOTE: Wrote viya_users_curr (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _null_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS HTML: Destination opened (file=./webout_report.html).
+NOTE: PROC PRINT data=viya_users_curr
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
+NOTE: ODS HTML: Output written to /tmp/work/r_12efb038ee5c4cf1b2ac6775a3de909f/webout_report.html.
+NOTE: DATA viya_users_target
+
+
+NOTE: Read 1 rows from work.users_j_items.
+NOTE: Wrote viya_users_target (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _null_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS HTML: Destination opened (file=./webout_report.html).
+NOTE: PROC PRINT data=viya_users_target
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
+NOTE: ODS HTML: Output written to /tmp/work/r_12efb038ee5c4cf1b2ac6775a3de909f/webout_report.html.
+NOTE: DATA work.groups_c_items
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote work.groups_c_items (4 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.groups_t_items
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote work.groups_t_items (2 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table work.groups_to_add_to_target_user created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table work.groups_to_del_from_target_user created.
+NOTE: PROC SQL statement used.
+NOTE: [jenner-check mock] would PUT https://viya.example.com/identities/groups/OTRCIS_READER/userMembers/bob@example.com
+NOTE: [jenner-check mock] would PUT https://viya.example.com/identities/groups/OTRCIS_WRITER/userMembers/bob@example.com
+NOTE: DATA _null_
+
+
+NOTE: Read 2 rows from work.groups_to_add_to_target_user.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _null_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _null_
+
+NOTE: Writing to fileref _webout (/tmp/work/r_12efb038ee5c4cf1b2ac6775a3de909f/webout.html)
+NOTE: DATA _null_ completed. Output written to fileref _webout (/tmp/work/r_12efb038ee5c4cf1b2ac6775a3de909f/webout.html)
+NOTE: ODS HTML: Destination opened (file=./webout_report.html).
+NOTE: PROC PRINT data=work.groups_to_add_to_target_user
+
+NOTE: PROC PRINT completed: 2 observations printed, 1 variables
+NOTE: ODS HTML: Output written to /tmp/work/r_12efb038ee5c4cf1b2ac6775a3de909f/webout_report.html.
+NOTE: DATA _null_
+
+
+NOTE: Read 0 rows from work.groups_to_del_from_target_user.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _null_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _null_
+
+NOTE: Writing to fileref _webout (/tmp/work/r_12efb038ee5c4cf1b2ac6775a3de909f/webout.html)
+NOTE: DATA _null_ completed. Output written to fileref _webout (/tmp/work/r_12efb038ee5c4cf1b2ac6775a3de909f/webout.html)

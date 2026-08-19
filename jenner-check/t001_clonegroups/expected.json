@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T08:30:00Z",
+  "_captured_run_id": "r_12efb038ee5c4cf1b2ac6775a3de909f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.users_j_items (3 rows, 2 columns).",
+    "NOTE: Wrote viya_users_curr (1 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 2 observations printed, 1 variables",
+    "NOTE: Read 0 rows from work.groups_to_del_from_target_user."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
